@@ -32,5 +32,8 @@
       ],
       "enabled": false
     }
-  ]
+  ],
+  "lockFileMaintenance": {
+    "enabled": false
+  }
 }
