@@ -15,9 +15,11 @@ qualified formula name (`brew install openrtmp/tap/librtmp2`) trusts just that
 formula automatically. To trust the whole tap up front instead, run
 `brew trust openrtmp/tap`.
 
-On macOS Sequoia, Tahoe, and Golden Gate (arm64) - plus Sequoia and Tahoe on
-Intel - `brew install` fetches a precompiled bottle from
-`packages.openrtmp.org`; other platforms build librtmp2 from source.
+On macOS Sequoia, Tahoe, and Golden Gate (arm64), `brew install` fetches a
+precompiled bottle from `packages.openrtmp.org`; other platforms build librtmp2
+from source. On Intel Macs this can take hours, because
+[Homebrew no longer builds Intel bottles](https://docs.brew.sh/Support-Tiers)
+for the build dependencies either.
 
 ## Moving from `openrtmp/packages`
 
