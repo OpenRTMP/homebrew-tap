@@ -1,16 +1,9 @@
 class Librtmp2 < Formula
   desc "Modern RTMP and RTMPS protocol library"
   homepage "https://github.com/OpenRTMP/librtmp2"
-  url "https://github.com/OpenRTMP/librtmp2/releases/download/v0.17.6/librtmp2-0.17.6-src.tar.gz"
-  sha256 "b416104e9ea9856824b01882215b6c2616ab396a57e27c203435a71c28a8bb42"
+  url "https://github.com/OpenRTMP/librtmp2/releases/download/v0.17.7/librtmp2-0.17.7-src.tar.gz"
+  sha256 "df7fab3b21e0131b7dc0124fd68962f09a91cd9bb92cb00e63947c847bb88428"
   license "MIT"
-
-  bottle do
-    root_url "https://packages.openrtmp.org/homebrew/librtmp2/0.17.6"
-    sha256 cellar: :any, arm64_golden_gate: "d213fbbd2351c7c9ad6b8fab4379a79b8cdfa066c37662b8badfb8b426c72596"
-    sha256 cellar: :any, arm64_tahoe:       "8d7c39736cec6e6591d5e618e7c0fa2235b0cba3b07c84f9939f077923825f90"
-    sha256 cellar: :any, arm64_sequoia:     "2d18f58335a7b295c65f135677bfb11fa9dc5c470208630652fec3b6d6effeff"
-  end
 
   depends_on "cbindgen" => :build
   depends_on "pkgconf" => [:build, :test]
