@@ -5,6 +5,13 @@ class Librtmp2 < Formula
   sha256 "13f10688f3832dd9890bc77e0db54094ec58351e2ecb01a2e2089704047d7e89"
   license "MIT"
 
+  bottle do
+    root_url "https://packages.openrtmp.org/homebrew/librtmp2/0.17.8"
+    sha256 cellar: :any, arm64_golden_gate: "69d3838a8d5b079c327937427f5ab28f17b3b6566a68f3cc761e79b4b16ecee4"
+    sha256 cellar: :any, arm64_tahoe:       "84291902dfd48eb804ed7d9fdf3ecdda13ab4426bb473a8ab86d82c19cefbc92"
+    sha256 cellar: :any, arm64_sequoia:     "c6898238ac19be10a71b30dde97b187362e319bd9884023c542c9831d8c86196"
+  end
+
   depends_on "cbindgen" => :build
   depends_on "pkgconf" => [:build, :test]
   depends_on "rust" => :build
